@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("../assets/background\ 2.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: "Times New Roman", Times, serif;
+}
+
+.weather-card {
+  width: 100%;
+  max-width: 350px;
+
+  padding: 30px 25px;
+
+  border-radius: 12px;
+
+  background-color: rgba(0, 0, 0, 0.85);
+
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+
+  text-align: center;
+
+  color: white;
+}
+
+.form-control {
+  background-color: aqua;
+  border: none;
+
+  color: black;
+
+  font-size: 18px;
+}
+
+.form-control::placeholder {
+  color: #222;
+}
+
+.form-control:focus {
+  background-color: aqua;
+  color: black;
+
+  box-shadow: none;
+}
+
+#result h3,
+#result h4,
+#result p {
+  margin: 10px 0;
+}
