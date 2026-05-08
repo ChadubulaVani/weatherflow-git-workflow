@@ -1,3 +1,7 @@
+function toggleDarkMode() {
+  document.body.classList.toggle("dark");
+}
+
 async function getWeather() {
   const city = document.getElementById("city").value.trim();
 

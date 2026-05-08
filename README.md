@@ -60,4 +60,3 @@ main → feature branch → commit → push → PR → squash merge → delete b
 
 ## 👨‍💻 Author
 Chadubula Vani
-Aspiring Full Stack Developer
